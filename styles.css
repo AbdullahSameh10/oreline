@@ -53,3 +53,28 @@ h1{max-width:1080px;margin:40px auto 0;font-size:86px;line-height:88px;letter-sp
 .fig div{text-align:right}
 .fig b{display:block;font-size:26px;font-weight:600;letter-spacing:-.5px}
 .fig span{display:block;margin-top:4px;font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;color:#8A8A99}
+
+@media (max-width:1180px){
+  h1{font-size:64px;line-height:66px;letter-spacing:-2px;padding:0 24px}
+  .panel{grid-template-columns:1fr 1fr;height:auto}
+  .col+.col{border-left:0}
+  .col{border-top:1px solid var(--line)}
+  .col:first-child,.col:nth-child(2){border-top:0}
+  .col:nth-child(2){border-left:1px solid var(--line)}
+  .band{flex-wrap:wrap;gap:18px 28px}
+  .marks{margin-left:0;margin-right:0;flex-wrap:wrap;gap:22px}
+}
+@media (max-width:760px){
+  .wrap{padding:0 20px;max-width:100%}
+  .links{display:none}
+  .nav{height:64px}
+  .hero{padding-top:28px}
+  h1{font-size:40px;line-height:44px;letter-spacing:-1px;margin-top:26px;padding:0 4px}
+  .sub{font-size:15.5px;line-height:25px;margin-top:14px;padding:0 4px}
+  .cta{flex-direction:column;align-items:stretch;gap:10px;padding:0 4px}
+  .panel{grid-template-columns:1fr;margin-top:26px}
+  .col{border-left:0!important;border-top:1px solid var(--line)}
+  .col:first-child{border-top:0}
+  .band{padding-top:20px}
+  .fig{gap:24px}
+}
